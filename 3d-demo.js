@@ -1,4 +1,4 @@
-import * as THREE from './vendor/three.module.js';
+import * as THREE from './three.module.js';
 
 // 用幾何體組成可旋轉人體；所有模型都在瀏覽器內產生，不需要下載個人訓練資料。
 window.startThreeDemo = function startThreeDemo(canvas, profile) {
